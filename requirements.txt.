@@ -1,0 +1,15 @@
+opencv-python
+numpy
+mediapipe
+pyautogui
+comtypes
+pycaw
+screen-brightness-control
+protobuf
+pyttsx3
+SpeechRecognition
+pynput
+wikipedia
+eel
+PyAudio
+pywin32
